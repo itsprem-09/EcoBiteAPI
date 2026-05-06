@@ -1,0 +1,6 @@
+@EcoBite_HostAddress = http://localhost:5155
+
+GET {{EcoBite_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

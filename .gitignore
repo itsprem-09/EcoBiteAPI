@@ -1,0 +1,92 @@
+# EcoBite frontend workspace
+# The frontend is intentionally excluded from this repository.
+ecobite-frontend/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio user files
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Test results and coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+coverage.opencover.xml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET generated files
+wwwroot/lib/
+ClientBin/
+Generated_Code/
+*.generated.cs
+
+# Entity Framework temporary files
+efbundle.exe
+
+# Publish output
+publish/
+Published/
+app.publish/
+
+# Local configuration and secrets
+appsettings.*.local.json
+*.Development.local.json
+secrets.json
+.env
+.env.*
+
+# Database files
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# IIS / Azure / deployment local files
+*.Publish.xml
+*.pubxml
+*.pubxml.user
+ServiceDependencies/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.cache
